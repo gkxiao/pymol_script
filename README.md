@@ -31,5 +31,8 @@ pymol/bin/python ph4_session_build.py \
 ```bash
 load 3n7s_wet.pdb,prot
 load 3n7s_ligand.sdf,lig
+# 使用run命令，无参数导入药效团
 run build_ph4_model.py 
+# 或者不带run，使用参数导入指定的药效团
+build_ph4_model.py 3n7s_intact.pml prot, lig
 ```

@@ -3,7 +3,7 @@
 ### 1. 用CDPKit脚本`gen_ia_ph4s.py`获得基于结构的相互作用药效团模型
 ```bash
 cd example
-python gen_ia_ph4s.py -r 3n7s_wet.pdb -l 3n7s_ligand.sdf -o 3n7s_inter.pml -i 3n7s_inter.txt
+python gen_ia_ph4s.py -r 3n7s_wet.pdb -l 3n7s_ligand.sdf -o 3n7s_intact.pml -i 3n7s_intact.txt
 ```
 
 ### 2. 用pymol读入数据,设置Maestro预设风格
@@ -16,7 +16,7 @@ apply_style prot,lig
 ```
 ### 3. 根据CDPKit的药效团模型，展示蛋白-配体相互作用
 ```PYMOL
-ms_cdpkit 3n7s_inter.pml
+ms_cdpkit 3n7s_intact.pml
 ```
 
 

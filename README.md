@@ -26,3 +26,10 @@ pymol/bin/python ph4_session_build.py \
 3n7s_wet.pdb 3n7s_ligand.sdf 3n7s_intact.pml 3n7s_intact_session.pse
 ```
 
+## 在Pymol里展示药效团模型
+
+```bash
+load 3n7s_wet.pdb,prot
+load 3n7s_ligand.sdf,lig
+run build_ph4_model.py 
+```
